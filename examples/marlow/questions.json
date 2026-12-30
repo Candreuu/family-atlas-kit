@@ -1,0 +1,20 @@
+[
+  {
+    "id": "q1",
+    "person": "ada",
+    "kind": "parents",
+    "text": "Who were Ada Brandt's parents?",
+    "document": "Her birth entry, or a childhood census",
+    "held_at": "Dubuque County; Iowa state census 1905 and 1915",
+    "status": "open"
+  },
+  {
+    "id": "q2",
+    "person": "joan",
+    "kind": "parents",
+    "text": "Who were Joan Reyes's parents?",
+    "document": "Birth certificate, 1931",
+    "held_at": "Cook County Clerk",
+    "status": "open"
+  }
+]

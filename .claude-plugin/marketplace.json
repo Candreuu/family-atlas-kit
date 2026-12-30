@@ -1,0 +1,16 @@
+{
+  "name": "family-atlas-kit",
+  "owner": {
+    "name": "Candreuu"
+  },
+  "metadata": {
+    "description": "Family history research for AI agents: find missing records, test new facts against open questions, search households and name variants, prove identity, and share without exposing living people."
+  },
+  "plugins": [
+    {
+      "name": "family-atlas",
+      "source": "./",
+      "description": "Family history research for AI agents: find missing records, test new facts against open questions, search households and name variants, prove identity, and share without exposing living people."
+    }
+  ]
+}

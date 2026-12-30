@@ -1,0 +1,16 @@
+{
+  "id": "frank-grave",
+  "title": "Headstone of Frank Marlow",
+  "kind": "burial",
+  "date": "1961-01-30",
+  "place": "Dubuque, Iowa, USA",
+  "seen": "image",
+  "people": [
+    {
+      "name": "Frank Marlow",
+      "role": "deceased",
+      "born": "1899",
+      "person": "frank"
+    }
+  ]
+}

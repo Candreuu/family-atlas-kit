@@ -1,0 +1,34 @@
+{
+  "id": "ada-marriage-1926",
+  "title": "Marriage return, Frank Marlow and Ada Brandt",
+  "kind": "marriage",
+  "date": "1926-06-12",
+  "place": "Dubuque, Iowa, USA",
+  "seen": "image",
+  "people": [
+    {
+      "name": "Frank Marlow",
+      "role": "groom",
+      "age": 27,
+      "person": "frank"
+    },
+    {
+      "name": "Ada Brandt",
+      "role": "bride",
+      "age": 23,
+      "person": "ada"
+    },
+    {
+      "name": "Emil Sorg",
+      "role": "witness"
+    },
+    {
+      "name": "Hilda Sorg",
+      "role": "witness"
+    }
+  ],
+  "addresses": [
+    "418 Garfield Avenue"
+  ],
+  "text": "The return has no line for parents."
+}

@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "title": "The Marlow family (invented)",
+  "root": "ellen",
+  "people": {
+    "ellen": {
+      "id": "ellen",
+      "name": "Ellen Marlow",
+      "sex": "F",
+      "born": "1958-05-02",
+      "birthplace": "Dubuque, Iowa, USA",
+      "parents": [
+        "peter",
+        "joan"
+      ],
+      "tier": "Family"
+    },
+    "peter": {
+      "id": "peter",
+      "name": "Peter Marlow",
+      "sex": "M",
+      "born": "1929-11-20",
+      "birthplace": "Dubuque, Iowa, USA",
+      "died": "2001-02-08",
+      "deathplace": "Dubuque, Iowa, USA",
+      "parents": [
+        "frank",
+        "ada"
+      ],
+      "spouses": [
+        {
+          "id": "joan",
+          "married": "1954",
+          "place": "Dubuque, Iowa, USA"
+        }
+      ],
+      "tier": "Probable",
+      "reasoning": "Ada's obituary, seen as a clipping, names Peter as her son.",
+      "parents_basis": "obituary of Ada Marlow, 1988"
+    },
+    "joan": {
+      "id": "joan",
+      "name": "Joan Reyes",
+      "sex": "F",
+      "born": "1931-07-17",
+      "birthplace": "Chicago, Illinois, USA",
+      "died": "2019-03-04",
+      "deathplace": "Dubuque, Iowa, USA",
+      "spouses": [
+        {
+          "id": "peter",
+          "married": "1954",
+          "place": "Dubuque, Iowa, USA"
+        }
+      ],
+      "parents": [],
+      "tier": "Family"
+    },
+    "ada": {
+      "id": "ada",
+      "name": "Ada Brandt",
+      "sex": "F",
+      "born": "1903-03-14",
+      "birthplace": "Dubuque, Iowa, USA",
+      "died": "1988-10-01",
+      "deathplace": "Dubuque, Iowa, USA",
+      "parents": [],
+      "spouses": [
+        {
+          "id": "frank",
+          "married": "1926-06-12",
+          "place": "Dubuque, Iowa, USA"
+        }
+      ],
+      "aliases": [
+        "Ada Marlow"
+      ],
+      "tier": "Record"
+    },
+    "frank": {
+      "id": "frank",
+      "name": "Frank Marlow",
+      "sex": "M",
+      "born": "1899",
+      "birthplace": "Dubuque, Iowa, USA",
+      "died": "1961-01-30",
+      "deathplace": "Dubuque, Iowa, USA",
+      "buried": "Linwood Cemetery, Dubuque",
+      "parents": [],
+      "spouses": [
+        {
+          "id": "ada",
+          "married": "1926-06-12",
+          "place": "Dubuque, Iowa, USA"
+        }
+      ],
+      "tier": "Probable",
+      "reasoning": "Marriage return and grave agree on age and wife."
+    },
+    "hilda": {
+      "id": "hilda",
+      "name": "Hilda Brandt",
+      "sex": "F",
+      "born": "1900",
+      "birthplace": "Dubuque, Iowa, USA",
+      "parents": [],
+      "spouses": [
+        {
+          "id": "emil",
+          "married": "1922-09-05",
+          "place": "Dubuque, Iowa, USA"
+        }
+      ],
+      "tier": "Lead"
+    },
+    "emil": {
+      "id": "emil",
+      "name": "Emil Sorg",
+      "sex": "M",
+      "born": "1897",
+      "parents": [],
+      "spouses": [
+        {
+          "id": "hilda",
+          "married": "1922-09-05",
+          "place": "Dubuque, Iowa, USA"
+        }
+      ],
+      "tier": "Lead"
+    }
+  }
+}

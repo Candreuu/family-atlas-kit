@@ -1,0 +1,33 @@
+{
+  "id": "census-1910-brant",
+  "title": "1910 U.S. census, household of Otto Brant",
+  "kind": "census",
+  "date": "1910",
+  "place": "Dubuque, Iowa, USA",
+  "seen": "index",
+  "people": [
+    {
+      "name": "Otto Brant",
+      "role": "head",
+      "age": 38
+    },
+    {
+      "name": "Lena Brant",
+      "role": "wife",
+      "age": 35
+    },
+    {
+      "name": "Hilda Brant",
+      "role": "daughter",
+      "age": 10
+    },
+    {
+      "name": "Ada Brant",
+      "role": "daughter",
+      "age": 7
+    }
+  ],
+  "addresses": [
+    "418 Garfield Ave"
+  ]
+}

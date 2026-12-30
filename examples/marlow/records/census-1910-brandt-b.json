@@ -1,0 +1,23 @@
+{
+  "id": "census-1910-brandt-b",
+  "title": "1910 U.S. census, household of Karl Brandt",
+  "kind": "census",
+  "date": "1910",
+  "place": "Davenport, Iowa, USA",
+  "seen": "index",
+  "people": [
+    {
+      "name": "Karl Brandt",
+      "role": "head",
+      "age": 41
+    },
+    {
+      "name": "Ada Brandt",
+      "role": "daughter",
+      "age": 16
+    }
+  ],
+  "addresses": [
+    "77 Rock Street"
+  ]
+}

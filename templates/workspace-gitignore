@@ -1,0 +1,10 @@
+# This folder is private. If you use Git here, keep the repository private too.
+# Large and personal files stay out by default.
+originals/
+media/
+media.json
+reports/
+log/
+.env
+*.key
+.DS_Store

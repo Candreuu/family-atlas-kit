@@ -1,0 +1,33 @@
+{
+  "id": "hilda-marriage-1922",
+  "title": "Marriage certificate, Emil Sorg and Hilda Brandt",
+  "kind": "marriage",
+  "date": "1922-09-05",
+  "place": "Dubuque, Iowa, USA",
+  "seen": "image",
+  "people": [
+    {
+      "name": "Emil Sorg",
+      "role": "groom",
+      "age": 25,
+      "person": "emil"
+    },
+    {
+      "name": "Hilda Brandt",
+      "role": "bride",
+      "age": 22,
+      "person": "hilda"
+    },
+    {
+      "name": "Otto Brandt",
+      "role": "father"
+    },
+    {
+      "name": "Lena Fuchs",
+      "role": "mother"
+    }
+  ],
+  "addresses": [
+    "418 Garfield Ave."
+  ]
+}

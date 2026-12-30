@@ -1,0 +1,15 @@
+{
+  "about": "Other people's work that fits beside this kit. Each is pinned to the commit that was looked at. Nothing here is bundled, and nothing is downloaded until you ask. Read a project before you run it.",
+  "looked_at": "2026-12-29",
+  "companions": [
+    {"id": "ethical-kit", "repo": "starl3xx/ethical-genealogy-agent-kit", "commit": "5621aee6a56c8dc2bbec35143b91b09b9a9dab83", "license": "MIT", "for": "Which archives a program may search, a desk for the work only a person may do, and word-by-word handwriting review.", "use": "/plugin install ethical-genealogy-agent-kit --marketplace starl3xx/ethical-genealogy-agent-kit"},
+    {"id": "ourfamily", "repo": "idogoldd/ourfamily.md", "commit": "5833b53bd026e83262704dbf52d9b5cb291ae251", "license": "MIT", "for": "A family website from plain files: ancestor fan, timeline, globe, sources, and a password version for relatives. Takes the family.ged that this kit writes.", "use": "npm ci && npm run import -- ../shared/family.ged imported && npm start -- imported"},
+    {"id": "autoresearch", "repo": "mattprusak/autoresearch-genealogy", "commit": "ce3c31ac7698f0599c934dc757e8c7d42f0b6376", "license": "MIT", "for": "Research prompts, and archive guides by country."},
+    {"id": "cuth-skills", "repo": "ItIsCuthNotCup/genealogy-agent-skills", "commit": "b63893f2de804c2aa6ebcd5fca4be8196b685dc2", "license": "Apache-2.0", "for": "Specialist skills: ship manifests, headstones, place names that changed country."},
+    {"id": "sliday", "repo": "sliday/genealogy-research", "commit": "3181946c5b2dc1a40515f9af7f0c3c6795e63d23", "license": "MIT", "for": "Unindexed scans and old handwriting."},
+    {"id": "ex-ussr", "repo": "DenisSergeevitch/ex-ussr-kinship-research", "commit": "f146bc76363cf47bcfc1661cddf82090864eb250", "license": "MIT", "for": "Families from the former Soviet Union."},
+    {"id": "genealogy-mcp", "repo": "igormel81/genealogy-mcp", "commit": "a9d7d19b182ee8c7966311395e74a5f0e9062962", "license": "MIT", "for": "MCP server: a catalogue of archives, old calendars, transliteration, DNA amounts, tree checks.", "use": "claude mcp add genealogy -- uvx genealogy-mcp==0.8.2"},
+    {"id": "genealogy-records", "repo": "cyanheads/genealogy-mcp-server", "commit": "685b90de71c33de43b24e8ae33b66fbcc314c143", "license": "Apache-2.0", "for": "MCP server: WikiTree, Open Archives and U.S. vital indexes. Needs Node 24 or newer.", "use": "claude mcp add genealogy-records -- npx -y @cyanheads/genealogy-mcp-server@0.6.0"},
+    {"id": "familysearch-mcp", "repo": "ianderso/familysearch-mcp", "commit": "7c7bc0a5618a2a26464ce4488fdab570b019f0a3", "license": "MIT", "for": "MCP server: places and the film catalogue without an account. Record search needs your own FamilySearch token, and their terms apply.", "use": "claude mcp add familysearch -- uvx familysearch-mcp==1.4.0"}
+  ]
+}

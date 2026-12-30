@@ -1,0 +1,745 @@
+{
+  "about": "Records that should exist for a person, by place and date. 'checked' is the day the dates were compared with the source; null means they come from general knowledge and still need checking before you rely on them. A record that should exist can still be lost, unindexed, or closed. 'source_kind: secondary' marks a source that is not an archive or a government.",
+  "rules": [
+    {
+      "id": "us-census",
+      "name": "U.S. federal census",
+      "kind": "census",
+      "where": [
+        "US"
+      ],
+      "years": [
+        1790,
+        1800,
+        1810,
+        1820,
+        1830,
+        1840,
+        1850,
+        1860,
+        1870,
+        1880,
+        1900,
+        1910,
+        1920,
+        1930,
+        1940,
+        1950
+      ],
+      "household": true,
+      "note": "Everyone in the household is named from 1850. Most of 1890 was destroyed in a fire in 1921. The 1960 census opens in April 2032.",
+      "source": "https://www.archives.gov/research/census/about",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "us-ny-census",
+      "name": "New York State census",
+      "kind": "census",
+      "where": [
+        "US-NY"
+      ],
+      "years": [
+        1855,
+        1865,
+        1875,
+        1892,
+        1905,
+        1915,
+        1925
+      ],
+      "household": true,
+      "note": "Survival differs by county. The state's own copies for 1801 to 1905 burned in 1911, so earlier years depend on county copies.",
+      "source": "https://nysl.nysed.gov/genealogy/nyscens",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "us-nj-census",
+      "name": "New Jersey state census",
+      "kind": "census",
+      "where": [
+        "US-NJ"
+      ],
+      "years": [
+        1855,
+        1865,
+        1875,
+        1885,
+        1895,
+        1905,
+        1915
+      ],
+      "household": true,
+      "source": "https://www.census.gov/about/history/census-records-family-history/family-records/genealogical-resources/state-censuses.html",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "us-ia-census",
+      "name": "Iowa state census",
+      "kind": "census",
+      "where": [
+        "US-IA"
+      ],
+      "years": [
+        1856,
+        1885,
+        1895,
+        1905,
+        1915,
+        1925
+      ],
+      "household": true,
+      "note": "Earlier partial counts exist from 1836 to 1854.",
+      "source": "https://www.census.gov/about/history/census-records-family-history/family-records/genealogical-resources/state-censuses.html",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "us-ks-census",
+      "name": "Kansas state census",
+      "kind": "census",
+      "where": [
+        "US-KS"
+      ],
+      "years": [
+        1855,
+        1865,
+        1875,
+        1885,
+        1895,
+        1905,
+        1915,
+        1925
+      ],
+      "household": true,
+      "source": "https://www.census.gov/about/history/census-records-family-history/family-records/genealogical-resources/state-censuses.html",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "us-fl-census",
+      "name": "Florida state census",
+      "kind": "census",
+      "where": [
+        "US-FL"
+      ],
+      "years": [
+        1885,
+        1935,
+        1945
+      ],
+      "household": true,
+      "note": "Other counts between 1825 and 1895 are listed; coverage is partial.",
+      "source": "https://www.census.gov/about/history/census-records-family-history/family-records/genealogical-resources/state-censuses.html",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "us-ww1-draft",
+      "name": "First World War draft card",
+      "kind": "military",
+      "where": [
+        "US"
+      ],
+      "years": [
+        1917,
+        1918
+      ],
+      "sex": "M",
+      "born": [
+        1872,
+        1900
+      ],
+      "note": "Three registrations: 5 June 1917, 5 June 1918, 12 September 1918. Registration is not service. Birth years worked out from the ages given.",
+      "source": "https://www.archives.gov/research/military/ww1/draft-registration",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "us-ww2-old",
+      "name": "Fourth Registration, the \"Old Man's Draft\"",
+      "kind": "military",
+      "where": [
+        "US"
+      ],
+      "years": [
+        1942
+      ],
+      "sex": "M",
+      "born": [
+        1877,
+        1897
+      ],
+      "note": "Gives birthplace, employer and a contact. No cards survive for AL, FL, GA, ME, MS, NC, SC, TN. Read both sides.",
+      "source": "https://www.archives.gov/st-louis/selective-service",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "us-ww2-young",
+      "name": "Second World War draft card",
+      "kind": "military",
+      "where": [
+        "US"
+      ],
+      "years": [
+        1940,
+        1947
+      ],
+      "span": true,
+      "sex": "M",
+      "born": [
+        1897,
+        1929
+      ],
+      "source": "https://www.archives.gov/st-louis/selective-service",
+      "checked": null
+    },
+    {
+      "id": "us-ss5",
+      "name": "Social Security application (SS-5) or NUMIDENT entry",
+      "kind": "social security",
+      "where": [
+        "US"
+      ],
+      "years": [
+        1936,
+        2007
+      ],
+      "span": true,
+      "born": [
+        1866,
+        1990
+      ],
+      "names_parents": true,
+      "note": "Names both parents. The National Archives file covers verified deaths up to 2007 and is not complete. Entries for people born by 1910 are often short.",
+      "source": "https://aad.archives.gov/aad/series-description.jsp?s=5057",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "us-naturalization",
+      "name": "Naturalization petition",
+      "kind": "naturalization",
+      "where": [
+        "US"
+      ],
+      "years": [
+        1906,
+        1990
+      ],
+      "span": true,
+      "immigrant": true,
+      "note": "From 27 September 1906 a petition gives birthplace, arrival, spouse and children. Earlier ones say little. From April 1956 the file sits in the A-File.",
+      "source": "https://www.archives.gov/research/immigration/naturalization",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "us-death",
+      "name": "State death certificate",
+      "kind": "death",
+      "where": [
+        "US"
+      ],
+      "event": "died",
+      "from": 1910,
+      "names_parents": true,
+      "note": "Start dates differ by state. The parents' names are only as good as the informant.",
+      "source": null,
+      "checked": null
+    },
+    {
+      "id": "us-marriage",
+      "name": "Marriage licence, return or certificate",
+      "kind": "marriage",
+      "where": [
+        "US"
+      ],
+      "event": "married",
+      "from": 1850,
+      "names_parents": true,
+      "note": "Whether parents are named depends on state and year. Ask for the application as well as the certificate.",
+      "source": null,
+      "checked": null
+    },
+    {
+      "id": "gb-census",
+      "name": "Census of England and Wales",
+      "kind": "census",
+      "where": [
+        "GB-ENG",
+        "GB-WLS"
+      ],
+      "years": [
+        1841,
+        1851,
+        1861,
+        1871,
+        1881,
+        1891,
+        1901,
+        1911,
+        1921
+      ],
+      "household": true,
+      "note": "1931 burned and 1941 was not taken. 1841 rounds adult ages down and gives no relationships.",
+      "source": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/census-records/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "gb-1939",
+      "name": "1939 Register",
+      "kind": "census",
+      "where": [
+        "GB-ENG",
+        "GB-WLS"
+      ],
+      "years": [
+        1939
+      ],
+      "household": true,
+      "note": "Civilians only, 29 September 1939. Gives a birth date.",
+      "source": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/1939-register/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "gb-bmd",
+      "name": "Civil registration, England and Wales",
+      "kind": "birth",
+      "where": [
+        "GB-ENG",
+        "GB-WLS"
+      ],
+      "event": "born",
+      "from": 1837,
+      "names_parents": true,
+      "note": "Began 1 July 1837.",
+      "source": "https://www.gov.uk/research-family-history",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "gb-bmd-m",
+      "name": "Civil marriage certificate, England and Wales",
+      "kind": "marriage",
+      "where": [
+        "GB-ENG",
+        "GB-WLS"
+      ],
+      "event": "married",
+      "from": 1837,
+      "names_parents": true,
+      "note": "Names the fathers.",
+      "source": "https://www.gov.uk/research-family-history",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "gb-bmd-d",
+      "name": "Civil death certificate, England and Wales",
+      "kind": "death",
+      "where": [
+        "GB-ENG",
+        "GB-WLS"
+      ],
+      "event": "died",
+      "from": 1837,
+      "source": "https://www.gov.uk/research-family-history",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "gb-parish",
+      "name": "Parish register, England and Wales",
+      "kind": "baptism",
+      "where": [
+        "GB-ENG",
+        "GB-WLS"
+      ],
+      "event": "born",
+      "from": 1538,
+      "names_parents": true,
+      "note": "Ordered in September 1538. Few Welsh registers begin before 1600.",
+      "source": "https://media.nationalarchives.gov.uk/index.php/the-parish-administration-and-records/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "sc-census",
+      "name": "Census of Scotland",
+      "kind": "census",
+      "where": [
+        "GB-SCT"
+      ],
+      "years": [
+        1841,
+        1851,
+        1861,
+        1871,
+        1881,
+        1891,
+        1901,
+        1911,
+        1921
+      ],
+      "household": true,
+      "note": "1921 was taken on 19 June, in the holidays for many families.",
+      "source": "https://www.scotlandspeople.gov.uk/help-and-support/guides/census-returns",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "sc-birth",
+      "name": "Statutory birth register, Scotland",
+      "kind": "birth",
+      "where": [
+        "GB-SCT"
+      ],
+      "event": "born",
+      "from": 1855,
+      "names_parents": true,
+      "source": "https://www.scotlandspeople.gov.uk/help-and-support/guides/statutory-registers",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "sc-marriage",
+      "name": "Statutory marriage register, Scotland",
+      "kind": "marriage",
+      "where": [
+        "GB-SCT"
+      ],
+      "event": "married",
+      "from": 1855,
+      "names_parents": true,
+      "source": "https://www.scotlandspeople.gov.uk/help-and-support/guides/statutory-registers",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "sc-death",
+      "name": "Statutory death register, Scotland",
+      "kind": "death",
+      "where": [
+        "GB-SCT"
+      ],
+      "event": "died",
+      "from": 1855,
+      "names_parents": true,
+      "note": "A Scottish death entry names both parents, which makes it one of the best routes back.",
+      "source": "https://www.scotlandspeople.gov.uk/help-and-support/guides/statutory-register-deaths",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "sc-opr",
+      "name": "Old Parish Register, Scotland",
+      "kind": "baptism",
+      "where": [
+        "GB-SCT"
+      ],
+      "event": "born",
+      "from": 1553,
+      "to": 1854,
+      "names_parents": true,
+      "source": "https://www.nrscotland.gov.uk/learning-and-events/research-guides/coverage-of-the-old-parish-registers/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ie-census",
+      "name": "Census of Ireland",
+      "kind": "census",
+      "where": [
+        "IE",
+        "GB-NIR"
+      ],
+      "years": [
+        1901,
+        1911
+      ],
+      "household": true,
+      "note": "Free online. There was no census in 1921.",
+      "source": "https://nationalarchives.ie/search-the-1926-census-2/census-1926/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ie-1926",
+      "name": "Census of 1926, Irish Free State",
+      "kind": "census",
+      "where": [
+        "IE"
+      ],
+      "years": [
+        1926
+      ],
+      "household": true,
+      "note": "Free online since 18 April 2026. 26 counties only.",
+      "source": "https://nationalarchives.ie/search-the-1926-census-2/census-1926/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ie-birth",
+      "name": "Civil birth register, Ireland",
+      "kind": "birth",
+      "where": [
+        "IE",
+        "GB-NIR"
+      ],
+      "event": "born",
+      "from": 1864,
+      "names_parents": true,
+      "source": "https://www.irishgenealogy.ie/irish-records/records/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ie-marriage",
+      "name": "Civil marriage register, Ireland",
+      "kind": "marriage",
+      "where": [
+        "IE",
+        "GB-NIR"
+      ],
+      "event": "married",
+      "from": 1845,
+      "names_parents": true,
+      "note": "Non-Catholic marriages from 1845, everyone from 1864. Names the fathers.",
+      "source": "https://www.irishgenealogy.ie/irish-records/records/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ie-death",
+      "name": "Civil death register, Ireland",
+      "kind": "death",
+      "where": [
+        "IE",
+        "GB-NIR"
+      ],
+      "event": "died",
+      "from": 1864,
+      "source": "https://www.irishgenealogy.ie/irish-records/records/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ca-census",
+      "name": "Census of Canada",
+      "kind": "census",
+      "where": [
+        "CA"
+      ],
+      "years": [
+        1851,
+        1861,
+        1871,
+        1881,
+        1891,
+        1901,
+        1911,
+        1921,
+        1931
+      ],
+      "household": true,
+      "note": "Opens 92 years after it was taken. The Prairies also have 1906, 1916 and 1926.",
+      "source": "https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/censuses.html",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "de-birth",
+      "name": "Civil registry (Standesamt) birth entry, Germany",
+      "kind": "birth",
+      "where": [
+        "DE"
+      ],
+      "event": "born",
+      "from": 1876,
+      "names_parents": true,
+      "note": "Nationwide from 1876. Prussia from 1874 and some western regions earlier, under French rule: not checked.",
+      "source": "https://www.myheritage.com/wiki/German_civil_records",
+      "checked": "2026-12-29",
+      "source_kind": "secondary"
+    },
+    {
+      "id": "de-church",
+      "name": "Church book, Germany",
+      "kind": "baptism",
+      "where": [
+        "DE"
+      ],
+      "event": "born",
+      "from": 1600,
+      "names_parents": true,
+      "note": "Start dates differ by parish. You need the exact village and the denomination first.",
+      "source": null,
+      "checked": null
+    },
+    {
+      "id": "es-birth",
+      "name": "Registro Civil birth entry, Spain",
+      "kind": "birth",
+      "where": [
+        "ES"
+      ],
+      "event": "born",
+      "from": 1871,
+      "names_parents": true,
+      "note": "In force from 1 January 1871.",
+      "source": "https://www.myheritage.com/wiki/Civil_records_in_the_Basque_Country",
+      "checked": "2026-12-29",
+      "source_kind": "secondary"
+    },
+    {
+      "id": "es-church",
+      "name": "Parish baptism, Spain",
+      "kind": "baptism",
+      "where": [
+        "ES"
+      ],
+      "event": "born",
+      "from": 1564,
+      "names_parents": true,
+      "note": "You need the municipality first.",
+      "source": null,
+      "checked": null
+    },
+    {
+      "id": "fr-birth",
+      "name": "État civil birth entry, France",
+      "kind": "birth",
+      "where": [
+        "FR"
+      ],
+      "event": "born",
+      "from": 1792,
+      "names_parents": true,
+      "source": "https://script.byu.edu/french-handwriting/documents/civil-records/general",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "it-birth",
+      "name": "Stato civile birth entry, Italy",
+      "kind": "birth",
+      "where": [
+        "IT"
+      ],
+      "event": "born",
+      "from": 1866,
+      "names_parents": true,
+      "note": "Used everywhere from 1866. Many places have registers from Napoleon's time (1804 to 1815) on.",
+      "source": "https://script.byu.edu/italian-handwriting/documents/civil-records/general",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "nl-birth",
+      "name": "Burgerlijke stand birth entry, Netherlands",
+      "kind": "birth",
+      "where": [
+        "NL"
+      ],
+      "event": "born",
+      "from": 1811,
+      "names_parents": true,
+      "source": "https://en.wikipedia.org/wiki/Civil_registration",
+      "checked": "2026-12-29",
+      "source_kind": "secondary"
+    },
+    {
+      "id": "mx-birth",
+      "name": "Registro Civil birth entry, Mexico",
+      "kind": "birth",
+      "where": [
+        "MX"
+      ],
+      "event": "born",
+      "from": 1859,
+      "names_parents": true,
+      "source": "https://script.byu.edu/spanish-handwriting/documents/civil-records/general",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "cu-birth",
+      "name": "Civil birth entry, Cuba",
+      "kind": "birth",
+      "where": [
+        "CU"
+      ],
+      "event": "born",
+      "from": 1885,
+      "names_parents": true,
+      "note": "Most originals are only in Cuba. U.S. and Spanish consular records are often the faster route.",
+      "source": null,
+      "checked": null
+    },
+    {
+      "id": "ve-birth",
+      "name": "Civil birth entry, Venezuela",
+      "kind": "birth",
+      "where": [
+        "VE"
+      ],
+      "event": "born",
+      "from": 1873,
+      "names_parents": true,
+      "source": null,
+      "checked": null
+    },
+    {
+      "id": "any-birth",
+      "name": "Birth or baptism record",
+      "kind": "birth",
+      "where": [
+        "*"
+      ],
+      "event": "born",
+      "names_parents": true,
+      "fallback": true,
+      "source": null,
+      "checked": null
+    },
+    {
+      "id": "any-marriage",
+      "name": "Marriage record",
+      "kind": "marriage",
+      "where": [
+        "*"
+      ],
+      "event": "married",
+      "names_parents": true,
+      "fallback": true,
+      "source": null,
+      "checked": null
+    },
+    {
+      "id": "any-death",
+      "name": "Death record",
+      "kind": "death",
+      "where": [
+        "*"
+      ],
+      "event": "died",
+      "fallback": true,
+      "source": null,
+      "checked": null
+    },
+    {
+      "id": "any-burial",
+      "name": "Burial, plot card and everyone else in the plot",
+      "kind": "burial",
+      "where": [
+        "*"
+      ],
+      "event": "died",
+      "note": "Ask who bought the plot and who else is in it. A date on a burial index is often the interment, not the death.",
+      "source": null,
+      "checked": null
+    },
+    {
+      "id": "any-notice",
+      "name": "Obituary or death notice",
+      "kind": "newspaper",
+      "where": [
+        "*"
+      ],
+      "event": "died",
+      "from": 1850,
+      "note": "Names survivors and married daughters.",
+      "source": null,
+      "checked": null
+    },
+    {
+      "id": "any-probate",
+      "name": "Will, probate or estate without a will",
+      "kind": "probate",
+      "where": [
+        "*"
+      ],
+      "event": "died",
+      "note": "An estate without a will lists the heirs.",
+      "source": null,
+      "checked": null
+    }
+  ]
+}

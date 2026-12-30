@@ -1,0 +1,25 @@
+{
+  "name": "family-atlas",
+  "version": "0.1.0",
+  "description": "Family history research for AI agents: find missing records, test new facts against open questions, search households and name variants, prove identity, and share without exposing living people.",
+  "author": {
+    "name": "Candreuu"
+  },
+  "license": "MIT",
+  "keywords": [
+    "genealogy",
+    "family-history",
+    "research",
+    "mcp",
+    "skills"
+  ],
+  "repository": "https://github.com/Candreuu/family-atlas-kit",
+  "mcpServers": {
+    "family-atlas": {
+      "command": "python3",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/atlas/mcp_server.py"
+      ]
+    }
+  }
+}
